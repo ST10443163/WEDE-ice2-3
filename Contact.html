@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Coastal Coffee co.</title>
+        <!--Link CSS-->
+        <link rel="stylesheet" href="css/Styles.css">
+    </head>
+
+    <body>
+        <!--Header with navigation-->
+        <header>
+            <h1>Coastal Coffee Co</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Menu.html">Menu</a></li>
+                    <li><a href="Gallary.html">Gallary</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!--Contact form-->
+        <section>
+            <h2>We's love to hear from you</h2>
+            <form onsubmit="return validateForm()">
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Jane">
+                <br>
+                <label for="messege">Message</label>
+                <textarea id="message" placeholder="Enter message"></textarea>
+                <br>
+                <button id="formMessage"></button>
+            </form>
+            <p id="formMessage"></p>
+        </section>
+
+        <!--Footer-->
+        <footer>
+            <p>&copy; 2025 Coastal Coffee CO</p>
+        </footer>
+
+        <!--Link JS-->
+        <script src="js/script.js"></script>
+    </body>
+</html>

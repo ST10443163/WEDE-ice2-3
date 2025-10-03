@@ -1,0 +1,65 @@
+/*General reset*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/*Header*/
+header {
+    background: #6b4226;
+    color: white;
+    padding: 1rem;
+}
+
+/*Navigation*/
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/*Hero section*/
+.hero {
+    background: url('https://via.placeholder.com/1200x400') no-repeat center;
+    background-size: cover;
+    color: white;
+    padding: 5rem 0;
+}
+
+/*Newsletter*/
+.newsletter {
+    background: #f4f4f4;
+    padding: 2rem;
+}
+
+/*Menu list*/
+#menuList {
+    list-style: none;
+    padding: 0;
+}
+
+/*Gallery imgages*/
+.gallery img {
+    margin: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+}
+
+/*Footer*/
+footer {
+    background: #6b4226;
+    color: white;
+    padding: 1rem;
+    margin-top: 2rem;
+}
